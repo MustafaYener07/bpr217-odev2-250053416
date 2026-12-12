@@ -11,8 +11,9 @@ public class Main {
                 new EkspresGonderi("KG104503", "Erdem Metin", "Berat Yanıkoğlu", 2.0, true),
                 new EkspresGonderi("KG104504", "Ömer İnanç Tokmak", "Mustafa Yener Şahin", 4.5, false),
                 new SogukZincirGonderi("KG104505", "Anadolu İlaç A.Ş.", "Akdeniz Eczanesi", 5.0, -18),
-                new SogukZincirGonderi("KG104506", "Toros Süt Ürünleri", "Nehir Market", 8.0, 4)
-                
+                new SogukZincirGonderi("KG104506", "Toros Süt Ürünleri", "Nehir Market", 8.0, 4),
+                new UluslararasiGonderi("KG104507", "Antalya Tekstil Ltd.", "Hans Weber", 6.0, "Almanya", 220.0),
+                new UluslararasiGonderi("KG104508", "Mavi Teknoloji A.Ş.", "Elena Rossi", 3.0, "İtalya", 0.0)
         };
 
         
@@ -66,7 +67,7 @@ public class Main {
         System.out.printf("Seçilen gönderi (%s) %%15 indirimli ücret: %.2f TL%n",
                 indirimliGonderi.getTakipNo(), indirimliGonderi.ucretHesapla(15));
 
-        // Hatalı Mesaj
+        // Hatalı Mesajwa
          //Gonderi soyutGonderiDenemesi = new Gonderi("KG000001", "Ömer Bahadır", "Eren Barış", 2.0);
     }
 }
